@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { asset } from "@/lib/asset";
 
 export default function Hero() {
   return (
@@ -6,7 +7,7 @@ export default function Hero() {
       <div className="hero-pattern relative min-h-[420px] sm:min-h-[500px] lg:min-h-[560px]">
         <div className="absolute inset-0">
           <Image
-            src="/hero-room.jpg"
+            src={asset("/hero-room.jpg")}
             alt="חדר שיעורים"
             fill
             priority

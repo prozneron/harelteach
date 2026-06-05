@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Heebo } from "next/font/google";
+import { asset } from "@/lib/asset";
 import "./globals.css";
 
 const heebo = Heebo({
@@ -13,8 +14,8 @@ export const metadata: Metadata = {
   description:
     "הראל מזור — מורה פרטי למתמטיקה ומדעים. שיעורים לכיתות א-ח, כולל שיעור העשרה במתמטיקה, מדעים וביולוגיה.",
   icons: {
-    icon: "/logo.svg",
-    apple: "/logo.svg",
+    icon: asset("/logo.svg"),
+    apple: asset("/logo.svg"),
   },
 };
 

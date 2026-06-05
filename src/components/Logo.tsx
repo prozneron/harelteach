@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { asset } from "@/lib/asset";
 
 type LogoProps = {
   size?: number;
@@ -14,7 +15,7 @@ export default function Logo({
   return (
     <div className={`flex items-center gap-3 ${className}`}>
       <Image
-        src="/logo.svg"
+        src={asset("/logo.svg")}
         alt="לוגו הראל מזור — טסרקט"
         width={size}
         height={size}
